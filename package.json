@@ -1,5 +1,5 @@
 {
-  "name": "projects",
+  "name": "slack-bot",
   "version": "1.0.0",
   "description": "A Slack bot with slash commands for cat facts, jokes, and a ping check",
   "main": "index.js",
